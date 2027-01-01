@@ -1,1 +1,273 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reina Creative Studio</title></head><body><h1>Reina Creative Studio - Coming Soon</h1><p>Contact: <a href="mailto:reina.creative.studio@gmail.com">reina.creative.studio@gmail.com</a></p></body></html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reina Creative Studio — Creating Dreams, Telling Stories.</title>
+<meta name="description" content="Reina Creative Studio — AI Filmmaker & Visual Storyteller Reinaの公式ポートフォリオ。想像を、心に残る映像へ。">
+<meta property="og:title" content="Reina Creative Studio">
+<meta property="og:description" content="Creating Dreams, Telling Stories. 想像を、心に残る映像へ。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reinacreative.pages.dev/">
+<meta property="og:image" content="https://reinacreative.pages.dev/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23f7efe3'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23b08a4f' font-family='serif'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+ --ivory:#faf5ec; --ivory2:#f3e9da; --rose-beige:#e9d5c3; --rose:#b98a7a;
+ --gold:#c2a15c; --gold-soft:#dcc08a; --brown:#4a3226; --brown-deep:#332219;
+ --ink:#4b3a30; --muted:#8a7466; --card:#fffdf8; --line:rgba(194,161,92,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--ivory),#f7eee1 40%,var(--ivory));color:var(--ink);
+ font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",Georgia,"Times New Roman",serif;
+ font-weight:400;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:var(--brown);text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--rose-beige)}
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:.8rem;
+ padding:.75rem 4vw;background:rgba(250,245,236,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-size:1rem;letter-spacing:.22em;color:var(--brown);line-height:1.3}
+.logo small{display:block;font-size:.55rem;letter-spacing:.42em;color:var(--gold)}
+nav{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+nav a.page{color:var(--ink);font-size:.82rem;letter-spacing:.14em}
+nav a.page:hover{color:var(--gold)}
+.sns-compact{display:flex;gap:.45rem}
+.sns-compact a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;
+ color:var(--gold);background:rgba(255,253,248,.7);transition:.3s}
+.sns-compact a:hover{color:var(--brown);box-shadow:0 0 16px rgba(220,192,138,.65);border-color:var(--gold-soft);transform:translateY(-1px)}
+.sns-compact svg{width:19px;height:19px;fill:currentColor}
+#langBtn{background:transparent;border:1px solid var(--gold);color:var(--brown);padding:.45rem .85rem;border-radius:999px;cursor:pointer;font-family:inherit;min-height:44px;letter-spacing:.1em}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:7.5rem 5vw 4.5rem;position:relative;
+ background:linear-gradient(180deg,rgba(250,245,236,.25),rgba(247,238,225,.55) 55%,var(--ivory)),url('assets/hero.jpg') center 22%/cover}
+.hero .kicker{letter-spacing:.45em;color:var(--brown);font-size:.78rem;text-shadow:0 1px 12px rgba(250,245,236,.9)}
+.hero h1{font-size:clamp(2.1rem,6.5vw,4.4rem);font-weight:400;letter-spacing:.05em;line-height:1.35;color:var(--brown-deep);
+ text-shadow:0 2px 24px rgba(250,245,236,.95);margin-top:1rem}
+.hero .jp{font-size:clamp(1rem,3vw,1.35rem);color:#7a5a44;letter-spacing:.32em;margin:1.4rem 0 2.4rem;text-shadow:0 1px 14px rgba(250,245,236,.95)}
+.btn{display:inline-block;padding:.95rem 2.1rem;margin:.35rem;border:1px solid var(--gold);border-radius:999px;
+ color:var(--brown);letter-spacing:.16em;transition:.3s;background:rgba(255,253,248,.75);min-height:48px}
+.btn.primary{background:linear-gradient(135deg,var(--gold-soft),var(--rose-beige));border-color:var(--gold)}
+.btn:hover{box-shadow:0 6px 22px rgba(194,161,92,.4);transform:translateY(-1px)}
+section{padding:5.5rem 5vw;max-width:1180px;margin:auto}
+h2{font-size:clamp(1.55rem,4vw,2.35rem);font-weight:400;letter-spacing:.2em;color:var(--brown);text-align:center}
+h2::after{content:"";display:block;width:56px;height:1px;background:var(--gold);margin:1rem auto 0}
+.sub{text-align:center;color:var(--muted);letter-spacing:.3em;font-size:.78rem;margin:.7rem 0 2.8rem}
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.2rem}
+.filters button{background:rgba(255,253,248,.8);color:var(--muted);border:1px solid var(--line);padding:.65rem 1.1rem;border-radius:999px;cursor:pointer;font-family:inherit;min-height:44px;letter-spacing:.06em}
+.filters button.active,.filters button:hover{color:#fffaf0;background:linear-gradient(135deg,var(--gold),var(--rose));border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.35s;box-shadow:0 8px 28px rgba(122,90,68,.08)}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(122,90,68,.16)}
+.thumb{aspect-ratio:16/9;background:linear-gradient(135deg,var(--rose-beige),var(--ivory2));display:grid;place-items:center;cursor:pointer;position:relative;color:var(--brown)}
+.thumb img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.play{position:absolute;width:62px;height:62px;border-radius:50%;border:1px solid rgba(255,250,240,.9);display:grid;place-items:center;background:rgba(74,50,38,.45);color:#fffaf0;font-size:1.2rem;backdrop-filter:blur(3px)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(250,245,236,.92);color:var(--brown);padding:.2rem .65rem;border-radius:999px;font-size:.68rem;letter-spacing:.12em}
+.card .body{padding:1.2rem 1.3rem 1.5rem}
+.card h3{font-weight:500;color:var(--brown-deep)}
+.card .genre{color:var(--gold);font-size:.72rem;letter-spacing:.22em}
+.card p{color:var(--muted);font-size:.92rem}
+iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.box{border:1px solid var(--line);border-radius:18px;padding:1.8rem;background:linear-gradient(160deg,rgba(255,253,248,.95),rgba(243,233,218,.65));box-shadow:0 8px 28px rgba(122,90,68,.07)}
+.box h3{color:var(--brown);letter-spacing:.16em;font-weight:500;margin-bottom:.9rem}
+.box li{list-style:none;padding:.4rem 0;border-bottom:1px solid rgba(194,161,92,.18)}
+.note{color:var(--muted);font-size:.88rem;text-align:center;margin-top:1.6rem}
+.about{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:2.8rem;align-items:center}
+.about img{border-radius:20px;border:1px solid var(--line);box-shadow:0 14px 40px rgba(122,90,68,.18)}
+.about h3{color:var(--brown);font-weight:500;letter-spacing:.1em;margin-bottom:1rem}
+/* Connect with Reina */
+.connect{text-align:center}
+.sns-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.1rem;margin-top:.5rem;text-align:left}
+.sns-card{display:flex;align-items:center;gap:1rem;padding:1.15rem 1.25rem;min-height:76px;border:1px solid var(--line);border-radius:18px;
+ background:linear-gradient(160deg,var(--card),rgba(243,233,218,.7));transition:.3s;position:relative}
+.sns-card:hover{transform:translateY(-3px);border-color:var(--gold-soft);box-shadow:0 12px 30px rgba(194,161,92,.28)}
+.sns-card .icon{width:48px;height:48px;min-width:48px;display:grid;place-items:center;border-radius:50%;
+ background:linear-gradient(135deg,var(--gold-soft),var(--rose-beige));color:var(--brown-deep)}
+.sns-card .icon svg{width:23px;height:23px;fill:currentColor}
+.sns-card .name{font-size:1.05rem;letter-spacing:.08em;color:var(--brown-deep);line-height:1.4}
+.sns-card .desc{display:block;font-size:.8rem;color:var(--muted);letter-spacing:.04em;line-height:1.5}
+.sns-card .ext{position:absolute;top:.8rem;right:.95rem;color:var(--gold);font-size:.85rem}
+.sns-card.featured{border-color:var(--gold);background:linear-gradient(150deg,#fff8ea,var(--rose-beige));box-shadow:0 10px 30px rgba(194,161,92,.25)}
+.sns-card.featured .icon{background:linear-gradient(135deg,var(--brown),#6b4632);color:var(--gold-soft)}
+.contact{text-align:center}
+footer{padding:3rem 5vw;text-align:center;border-top:1px solid var(--line);color:var(--muted);background:rgba(243,233,218,.5)}
+footer .sns-compact{justify-content:center;margin:1.2rem 0}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:860px){
+ nav a.page{display:none}
+ header{padding:.65rem 3vw}
+ .sns-compact a{width:40px;height:40px}
+ .about{grid-template-columns:1fr;gap:1.8rem}
+ .about img{max-width:320px;margin:auto}
+ section{padding:4.2rem 5vw}
+ .sns-cards{grid-template-columns:1fr}
+ .sns-card{min-height:72px}
+ .hero{padding-top:6.5rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<!-- SVG icon symbols: official-style glyphs drawn inline (no external assets) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.9A6.1 6.1 0 1 0 18.1 12 6.1 6.1 0 0 0 12 5.9zm0 10.1A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm7.9-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0z"/></symbol>
+ <symbol id="i-tt" viewBox="0 0 24 24"><path d="M19.6 6.3a4.8 4.8 0 0 1-3.5-4.6H12.6v13.7a2.9 2.9 0 1 1-2-2.7V9.1a6.4 6.4 0 1 0 5.5 6.3V8.1a8.2 8.2 0 0 0 4.7 1.5V6.1c-.4 0-.8.1-1.2.2z"/></symbol>
+ <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></symbol>
+ <symbol id="i-note" viewBox="0 0 24 24"><path d="M4 3h13.6L21 6.4V21H4zM16 5v4h3.4zM7 10h10v1.6H7zm0 3.4h10V15H7zm0 3.4h6.5v1.6H7z" fill-rule="evenodd"/></symbol>
+</svg>
+
+<header>
+  <a class="logo" href="#home">REINA<small>CREATIVE STUDIO</small></a>
+  <nav aria-label="Main">
+    <a class="page" href="#portfolio" data-ja="作品" data-en="Portfolio">作品</a>
+    <a class="page" href="#partners" data-ja="パートナー" data-en="Partnerships">パートナー</a>
+    <a class="page" href="#events" data-ja="イベント" data-en="Events">イベント</a>
+    <a class="page" href="#about" data-ja="紹介" data-en="About">紹介</a>
+    <a class="page" href="#connect">Connect</a>
+    <a class="page" href="#contact" data-ja="お問い合わせ" data-en="Contact">お問い合わせ</a>
+    <div class="sns-compact" aria-label="SNS">
+      <a href="https://x.com/Reina_Bunny_ai" target="_blank" rel="noopener" aria-label="X"><svg><use href="#i-x"/></svg></a>
+      <a href="https://www.instagram.com/reina_bunny_ai/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a href="https://www.tiktok.com/@reina_bunny_ai" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
+      <a href="https://youtube.com/@reinacreative" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+      <a href="https://note.com/reina_bunny_ai" target="_blank" rel="noopener" aria-label="note"><svg><use href="#i-note"/></svg></a>
+    </div>
+    <button id="langBtn" type="button" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home" style="max-width:none">
+  <div class="reveal">
+    <p class="kicker">REINA CREATIVE STUDIO</p>
+    <h1>Creating Dreams,<br>Telling Stories.</h1>
+    <p class="jp" data-ja="想像を、心に残る映像へ。" data-en="Imagination, into films that stay in the heart.">想像を、心に残る映像へ。</p>
+    <a class="btn primary" href="#portfolio" data-ja="ポートフォリオを見る" data-en="View Portfolio">ポートフォリオを見る</a>
+    <a class="btn" href="#contact" data-ja="制作のご相談" data-en="Contact for Projects">制作のご相談</a>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>PORTFOLIO</h2><p class="sub" data-ja="作品" data-en="Selected Works">作品</p>
+  <div class="filters" role="group" aria-label="Genre filter"></div>
+  <div class="grid" id="works"></div>
+  <p class="note" data-ja="※ 現在は仮素材（プレビュー）です。正式な作品タイトル・YouTube動画ID・サムネイルに差し替えて公開します。" data-en="* Preview placeholders. Official titles, YouTube IDs and thumbnails will replace these before launch.">※ 現在は仮素材（プレビュー）です。正式な作品タイトル・YouTube動画ID・サムネイルに差し替えて公開します。</p>
+</section>
+
+<section id="partners">
+  <h2>CREATIVE PARTNERSHIPS</h2><p class="sub" data-ja="企業パートナーシップ" data-en="Creative Partnerships">企業パートナーシップ</p>
+  <div class="partners">
+    <div class="box reveal"><h3>Elite Partner</h3><ul><li>DomoAI</li><li>TopView</li></ul></div>
+    <div class="box reveal"><h3>Creator Partner Program</h3><ul>
+      <li>Renoise AI</li><li>Newtake</li><li>Kinovi</li><li>GlobalGPT</li><li>arub.ai</li><li>AZ8</li><li>SJinn</li><li>Mage AI</li><li>Wizstar</li>
+    </ul></div>
+    <div class="box reveal"><h3 data-ja="その他のコラボレーション" data-en="Other Collaborations">その他のコラボレーション</h3>
+      <p data-ja="企業PR映像・クリエイティブコラボレーションのご相談を受け付けています。" data-en="Open to corporate PR films and creative collaborations.">企業PR映像・クリエイティブコラボレーションのご相談を受け付けています。</p></div>
+  </div>
+  <p class="note" data-ja="※ 企業ロゴは使用許可・ガイドライン確認後に掲載します。契約・報酬等の非公開情報は掲載しません。" data-en="* Logos will be added after permission/guideline checks. No confidential terms are published.">※ 企業ロゴは使用許可・ガイドライン確認後に掲載します。契約・報酬等の非公開情報は掲載しません。</p>
+</section>
+
+<!-- Achievements section intentionally omitted in Ver.2.2.
+     Extensible: add <section id="achievements"> here (and a nav link) once award records are ready. -->
+
+<section id="events">
+  <h2>EVENTS</h2><p class="sub" data-ja="主催イベント" data-en="Events">主催イベント</p>
+  <div class="partners">
+    <div class="box reveal"><h3>金髪華金 — Blonde Friday</h3>
+      <p data-ja="毎週金曜日に開催する、クリエイター参加型のハッシュタグイベント。" data-en="A weekly Friday hashtag event for creators.">毎週金曜日に開催する、クリエイター参加型のハッシュタグイベント。</p></div>
+    <div class="box reveal"><h3>CHRISTMAS AI VIDEO CONTEST 2026</h3>
+      <p data-ja="DomoAI Presents。応募総数195作品のクリスマス動画コンテスト。" data-en="Presented by DomoAI. A Christmas video contest with 195 entries.">DomoAI Presents。応募総数195作品のクリスマス動画コンテスト。</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>ABOUT</h2><p class="sub" data-ja="Reinaについて" data-en="About Reina">Reinaについて</p>
+  <div class="about reveal">
+    <img src="assets/profile.jpg" alt="Reina" loading="lazy">
+    <div>
+      <h3>Reina — AI Filmmaker &amp; Visual Storyteller</h3>
+      <p data-ja="AIを活用して活動するバーチャルクリエイター。短編映画、広告映像、ミュージックビデオ、ビジュアルアートを制作し、企業とのクリエイティブパートナーシップを通じて、想像を心に残る映像へと変えています。" data-en="A virtual creator working with AI. Reina creates short films, commercials, music videos and visual art, and through creative partnerships with companies, turns imagination into films that stay in the heart.">AIを活用して活動するバーチャルクリエイター。短編映画、広告映像、ミュージックビデオ、ビジュアルアートを制作し、企業とのクリエイティブパートナーシップを通じて、想像を心に残る映像へと変えています。</p>
+    </div>
+  </div>
+</section>
+
+<section id="connect" class="connect">
+  <h2>Connect with Reina</h2><p class="sub" data-ja="公式SNS" data-en="Official Social Media">公式SNS</p>
+  <div class="sns-cards">
+    <a class="sns-card featured reveal" href="https://x.com/Reina_Bunny_ai" target="_blank" rel="noopener">
+      <span class="icon"><svg><use href="#i-x"/></svg></span>
+      <span><span class="name">X</span>
+      <span class="desc" data-ja="メインSNS・動画・写真・イベント" data-en="Main Account · Videos, Photos &amp; Events">メインSNS・動画・写真・イベント</span></span>
+      <span class="ext" aria-hidden="true">↗</span></a>
+    <a class="sns-card reveal" href="https://www.instagram.com/reina_bunny_ai/" target="_blank" rel="noopener">
+      <span class="icon"><svg><use href="#i-ig"/></svg></span>
+      <span><span class="name">Instagram</span>
+      <span class="desc" data-ja="動画・写真" data-en="Videos &amp; Photos">動画・写真</span></span>
+      <span class="ext" aria-hidden="true">↗</span></a>
+    <a class="sns-card reveal" href="https://www.tiktok.com/@reina_bunny_ai" target="_blank" rel="noopener">
+      <span class="icon"><svg><use href="#i-tt"/></svg></span>
+      <span><span class="name">TikTok</span>
+      <span class="desc" data-ja="ショート動画" data-en="Short-form Videos">ショート動画</span></span>
+      <span class="ext" aria-hidden="true">↗</span></a>
+    <a class="sns-card reveal" href="https://youtube.com/@reinacreative" target="_blank" rel="noopener">
+      <span class="icon"><svg><use href="#i-yt"/></svg></span>
+      <span><span class="name">YouTube</span>
+      <span class="desc" data-ja="映像作品・ポートフォリオ" data-en="AI Films &amp; Portfolio">映像作品・ポートフォリオ</span></span>
+      <span class="ext" aria-hidden="true">↗</span></a>
+    <a class="sns-card reveal" href="https://note.com/reina_bunny_ai" target="_blank" rel="noopener">
+      <span class="icon"><svg><use href="#i-note"/></svg></span>
+      <span><span class="name">note</span>
+      <span class="desc" data-ja="レイナのフォトギャラリー" data-en="Reina's Photo Gallery">レイナのフォトギャラリー</span></span>
+      <span class="ext" aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>CONTACT</h2><p class="sub" data-ja="お問い合わせ" data-en="Contact">お問い合わせ</p>
+  <p data-ja="企業案件・広告映像制作・クリエイティブコラボレーションのご相談はこちらへ。" data-en="For corporate projects, commercials and creative collaborations, please contact:">企業案件・広告映像制作・クリエイティブコラボレーションのご相談はこちらへ。</p>
+  <p style="margin:1.4rem 0"><a class="btn primary" href="mailto:reina.creative.studio@gmail.com">reina.creative.studio@gmail.com</a></p>
+</section>
+</main>
+
+<footer>
+  <div class="logo">REINA<small>CREATIVE STUDIO</small></div>
+  <div class="sns-compact" aria-label="SNS">
+    <a href="https://x.com/Reina_Bunny_ai" target="_blank" rel="noopener" aria-label="X"><svg><use href="#i-x"/></svg></a>
+    <a href="https://www.instagram.com/reina_bunny_ai/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+    <a href="https://www.tiktok.com/@reina_bunny_ai" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
+    <a href="https://youtube.com/@reinacreative" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+    <a href="https://note.com/reina_bunny_ai" target="_blank" rel="noopener" aria-label="note"><svg><use href="#i-note"/></svg></a>
+  </div>
+  <p>© Reina Creative Studio</p>
+</footer>
+
+<script>
+// TODO: Replace placeholder works with official titles / YouTube video IDs / thumbnails.
+const GENRES=["Featured","Short Films","Commercials & Ads","Music Videos","Animation","Visual Art","Contest Films"];
+const WORKS=GENRES.map((g,i)=>({genre:g,en:"【仮素材】"+g+" Work",ja:"【仮素材】作品タイトル（要差し替え）",descJa:"正式な作品紹介文に差し替えます。",descEn:"Official description to be added.",yt:"TODO_VIDEO_ID_"+(i+1)}));
+let lang=localStorage.getItem("rcs-lang")||"ja", filter="Featured";
+const filtersEl=document.querySelector(".filters"), worksEl=document.getElementById("works");
+function renderFilters(){filtersEl.innerHTML=GENRES.map(g=>`<button type="button" class="${g===filter?'active':''}" data-g="${g}">${g}</button>`).join("");
+ filtersEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{filter=b.dataset.g;renderFilters();renderWorks();});}
+function renderWorks(){worksEl.innerHTML=WORKS.filter(w=>w.genre===filter).map(w=>`
+ <article class="card"><div class="thumb" role="button" tabindex="0" aria-label="Play video" data-yt="${w.yt}">
+   <img src="assets/hero.jpg" alt="" loading="lazy"><span class="badge">仮素材 / PLACEHOLDER</span><span class="play">▶</span></div>
+  <div class="body"><p class="genre">${w.genre}</p><h3>${w.en}</h3><p>${w.ja}</p><p>${lang==="ja"?w.descJa:w.descEn}</p></div></article>`).join("");
+ worksEl.querySelectorAll(".thumb").forEach(t=>{const play=()=>{if(t.dataset.yt.startsWith("TODO")){alert(lang==="ja"?"仮素材です。正式なYouTube動画IDを設定すると再生できます。":"Placeholder. Set an official YouTube ID to enable playback.");return;}
+   t.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${t.dataset.yt}?autoplay=1" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;};
+  t.onclick=play;t.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();play();}};});}
+function applyLang(){document.documentElement.lang=lang;
+ document.querySelectorAll("[data-ja]").forEach(el=>el.textContent=el.dataset[lang]);
+ document.getElementById("langBtn").textContent=lang==="ja"?"EN":"JP";
+ localStorage.setItem("rcs-lang",lang);renderWorks();}
+document.getElementById("langBtn").onclick=()=>{lang=lang==="ja"?"en":"ja";applyLang();};
+renderFilters();applyLang();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
